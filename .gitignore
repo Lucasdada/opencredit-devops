@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tfstate*
+.terraform/
+*.log
+.DS_Store
+
+# Local only: nothing here is code, so it is never pushed
+docs/
+*.md
+.idea/
+.vscode/
+.claude/
